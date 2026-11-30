@@ -112,6 +112,7 @@ A free Maple Player which can read Maple Worksheets is available at <A HREF="htt
 
 
 <OL> 
+ <LI> <a href="https://maple.cloud/app/6257045971271680/Computation+of+Mathieu+Functions%3A+A+Historical+Perspective"> Maple Cloud link for my CUNEF talk Nov 30, 2026 </a></LI>
  <LI> <a href="SupportCramersRuleReversion.html"> HTML version of support materials for "Series Reversion by Cramer's Rule" by myself and David Jeffrey. </a> One might instead want <a href="SupportCramersRuleReversion.ipynb"> the Jupyter notebook (Maple kernel) itself </a> </LI>
  <LI> <a href="HybridSNCPersonal.pdf"> Slides for Hybrid Symbolic-Numeric Methods: A Personal View </a>, a talk for the <a href="https://icms-conference.org/2026/"> ICMS conference in Waterloo </a> </LI>
  <LI> <a href="Structured_backward_error_for_the_WKB_method__CAIMS_2026.pdf"> Slides for Structured Backward Error for WKB (CAIMS June 2026, Regina) </a> There is a video of this talk on <a href="https://youtu.be/VSX1Zlgr9Po"> my YouTube channeel </a></LI>
