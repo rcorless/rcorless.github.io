@@ -112,6 +112,7 @@ A free Maple Player which can read Maple Worksheets is available at <A HREF="htt
 
 
 <OL> 
+ <LI> <a href="HistoryCAS.pdf"> Slides for Some Aspects of the History of Computer Algebra and Symbolic Computation </a>, a talk for the Seminario de Historia de la Matemática "Mariano Martínez" at Complutense Universidad Dec 2, 2026 </LI>
  <LI> <a href="https://maple.cloud/app/6257045971271680/Computation+of+Mathieu+Functions%3A+A+Historical+Perspective"> Maple Cloud link for my CUNEF talk Nov 30, 2026 </a></LI>
  <LI> <a href="SupportCramersRuleReversion.html"> HTML version of support materials for "Series Reversion by Cramer's Rule" by myself and David Jeffrey. </a> One might instead want <a href="SupportCramersRuleReversion.ipynb"> the Jupyter notebook (Maple kernel) itself </a> </LI>
  <LI> <a href="HybridSNCPersonal.pdf"> Slides for Hybrid Symbolic-Numeric Methods: A Personal View </a>, a talk for the <a href="https://icms-conference.org/2026/"> ICMS conference in Waterloo </a> </LI>
